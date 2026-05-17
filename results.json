@@ -1,0 +1,126 @@
+{
+  "collected_at": "2026-05-17T09:42:11Z",
+  "machines": [
+    {
+      "name": "win-bench-01",
+      "host": "10.20.30.41",
+      "os": "Windows Server 2022",
+      "tags": ["regression", "ui-tests"],
+      "status": "online",
+      "ports": { "ssh": true, "rdp": true, "winrm": true },
+      "uptime": "7d 04h 12m",
+      "cpu_load_pct": 18,
+      "memory_used_pct": 42,
+      "disk_free_gb": 184.3,
+      "last_seen": "2026-05-17T09:42:11Z",
+      "env_vars": {
+        "COMPUTERNAME": "WIN-BENCH-01",
+        "USERNAME": "testadmin",
+        "OS": "Windows_NT",
+        "PROCESSOR_ARCHITECTURE": "AMD64",
+        "NUMBER_OF_PROCESSORS": "8",
+        "PATH": "C:\\Windows\\system32;C:\\Windows;C:\\Python311\\;C:\\Program Files\\Git\\cmd;C:\\Program Files\\nodejs\\",
+        "TEMP": "C:\\Users\\testadmin\\AppData\\Local\\Temp",
+        "JAVA_HOME": "C:\\Program Files\\Java\\jdk-17",
+        "PYTHON_HOME": "C:\\Python311",
+        "TEST_ENV": "staging"
+      },
+      "tools": {
+        "python":     "Python 3.11.7",
+        "node":       "v20.11.0",
+        "git":        "git version 2.43.0.windows.1",
+        "dotnet":     "8.0.101",
+        "java":       "openjdk version \"17.0.9\" 2023-10-17",
+        "chrome":     "124.0.6367.119",
+        "powershell": "5.1.20348.2400"
+      },
+      "errors": []
+    },
+    {
+      "name": "win-bench-02",
+      "host": "10.20.30.42",
+      "os": "Windows 11 Pro",
+      "tags": ["smoke", "perf"],
+      "status": "online",
+      "ports": { "ssh": true, "rdp": true, "winrm": false },
+      "uptime": "2d 11h 03m",
+      "cpu_load_pct": 64,
+      "memory_used_pct": 71,
+      "disk_free_gb": 96.7,
+      "last_seen": "2026-05-17T09:42:13Z",
+      "env_vars": {
+        "COMPUTERNAME": "WIN-BENCH-02",
+        "USERNAME": "testadmin",
+        "OS": "Windows_NT",
+        "PROCESSOR_ARCHITECTURE": "AMD64",
+        "NUMBER_OF_PROCESSORS": "16",
+        "PATH": "C:\\Windows\\system32;C:\\Windows;C:\\Python312\\;C:\\Program Files\\Git\\cmd",
+        "TEMP": "C:\\Users\\testadmin\\AppData\\Local\\Temp",
+        "JAVA_HOME": "",
+        "PYTHON_HOME": "C:\\Python312",
+        "TEST_ENV": "perf"
+      },
+      "tools": {
+        "python":     "Python 3.12.2",
+        "node":       "v18.19.0",
+        "git":        "git version 2.42.0.windows.2",
+        "dotnet":     "7.0.405",
+        "java":       "not installed",
+        "chrome":     "124.0.6367.119",
+        "powershell": "7.4.1"
+      },
+      "errors": ["WinRM port 5985 closed"]
+    },
+    {
+      "name": "win-bench-03",
+      "host": "10.20.30.43",
+      "os": "Windows 10 Enterprise",
+      "tags": ["legacy"],
+      "status": "offline",
+      "ports": { "ssh": false, "rdp": false, "winrm": false },
+      "uptime": null,
+      "cpu_load_pct": null,
+      "memory_used_pct": null,
+      "disk_free_gb": null,
+      "last_seen": "2026-05-16T22:08:55Z",
+      "env_vars": {},
+      "tools": {},
+      "errors": ["Host unreachable: timeout after 5s"]
+    },
+    {
+      "name": "win-bench-04",
+      "host": "10.20.30.44",
+      "os": "Windows Server 2019",
+      "tags": ["api-tests", "ci"],
+      "status": "degraded",
+      "ports": { "ssh": true, "rdp": false, "winrm": true },
+      "uptime": "31d 02h 47m",
+      "cpu_load_pct": 88,
+      "memory_used_pct": 93,
+      "disk_free_gb": 12.4,
+      "last_seen": "2026-05-17T09:42:18Z",
+      "env_vars": {
+        "COMPUTERNAME": "WIN-BENCH-04",
+        "USERNAME": "testadmin",
+        "OS": "Windows_NT",
+        "PROCESSOR_ARCHITECTURE": "AMD64",
+        "NUMBER_OF_PROCESSORS": "4",
+        "PATH": "C:\\Windows\\system32;C:\\Windows;C:\\Python39\\;C:\\Program Files\\Git\\cmd",
+        "TEMP": "C:\\Users\\testadmin\\AppData\\Local\\Temp",
+        "JAVA_HOME": "C:\\Program Files\\Java\\jdk-11",
+        "PYTHON_HOME": "C:\\Python39",
+        "TEST_ENV": "ci"
+      },
+      "tools": {
+        "python":     "Python 3.9.13",
+        "node":       "v16.20.2",
+        "git":        "git version 2.39.2.windows.1",
+        "dotnet":     "6.0.421",
+        "java":       "openjdk version \"11.0.21\" 2023-10-17",
+        "chrome":     "not installed",
+        "powershell": "5.1.17763.5458"
+      },
+      "errors": ["RDP port 3389 closed", "Disk free below 15 GB threshold"]
+    }
+  ]
+}

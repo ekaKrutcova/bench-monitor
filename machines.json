@@ -1,0 +1,66 @@
+{
+  "_comment": "List of remote test machines to monitor. Credentials can also be supplied via env vars BENCH_USER / BENCH_PASS to avoid storing secrets here.",
+  "machines": [
+    {
+      "name": "win-bench-01",
+      "host": "10.20.30.41",
+      "os": "Windows Server 2022",
+      "tags": ["regression", "ui-tests"],
+      "ssh_port": 22,
+      "rdp_port": 3389,
+      "winrm_port": 5985,
+      "username": "testadmin"
+    },
+    {
+      "name": "win-bench-02",
+      "host": "10.20.30.42",
+      "os": "Windows 11 Pro",
+      "tags": ["smoke", "perf"],
+      "ssh_port": 22,
+      "rdp_port": 3389,
+      "winrm_port": 5985,
+      "username": "testadmin"
+    },
+    {
+      "name": "win-bench-03",
+      "host": "10.20.30.43",
+      "os": "Windows 10 Enterprise",
+      "tags": ["legacy"],
+      "ssh_port": 22,
+      "rdp_port": 3389,
+      "winrm_port": 5985,
+      "username": "testadmin"
+    },
+    {
+      "name": "win-bench-04",
+      "host": "10.20.30.44",
+      "os": "Windows Server 2019",
+      "tags": ["api-tests", "ci"],
+      "ssh_port": 22,
+      "rdp_port": 3389,
+      "winrm_port": 5985,
+      "username": "testadmin"
+    }
+  ],
+  "tools_to_check": [
+    { "name": "python",      "command": "python --version" },
+    { "name": "node",        "command": "node --version" },
+    { "name": "git",         "command": "git --version" },
+    { "name": "dotnet",      "command": "dotnet --version" },
+    { "name": "java",        "command": "java -version 2>&1 | Select-Object -First 1" },
+    { "name": "chrome",      "command": "(Get-Item 'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe').VersionInfo.ProductVersion" },
+    { "name": "powershell",  "command": "$PSVersionTable.PSVersion.ToString()" }
+  ],
+  "env_vars_to_show": [
+    "COMPUTERNAME",
+    "USERNAME",
+    "OS",
+    "PROCESSOR_ARCHITECTURE",
+    "NUMBER_OF_PROCESSORS",
+    "PATH",
+    "TEMP",
+    "JAVA_HOME",
+    "PYTHON_HOME",
+    "TEST_ENV"
+  ]
+}
